@@ -27,3 +27,6 @@
 * [Patch Notes Template](Patch-notes-template)
 * [Sprint Planning Template](Sprint-planning-template)
 * [Development Workflow](Development-Workflow)
+
+## Software Version
+Unity 2022.3.19f1
