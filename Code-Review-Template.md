@@ -1,3 +1,4 @@
+```
 # Code Review
 
 ## Functionality and Implementation
@@ -21,3 +22,4 @@ _Are there any bugs or issues in the code? Make sure to specify the severity lev
  - Enter Text Here
 
 ***
+```
