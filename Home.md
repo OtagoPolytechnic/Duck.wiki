@@ -6,15 +6,14 @@
 <summary> Sprint 1 </summary>
 
 - [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Planning)
-- [Retrospective](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Retrospective)
-- [Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Review)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Retrospective-and-Review)
 
 </details>
 
 <details closed>
 <summary> Sprint 2 </summary>
 
-- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-2-planning)
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-2-Planning)
 
 </details>
 
