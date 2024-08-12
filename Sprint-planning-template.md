@@ -17,14 +17,14 @@ TBD
 ## Assignments
 
 #### Rohan
-- [#TBD](../issues/TBD)
+- TBD - [#TBD](../issues/TBD)
 
 #### Kyle
-- [#TBD](../issues/TBD)
+- TBD - [#TBD](../issues/TBD)
 
 #### Alex
-- [#TBD](../issues/TBD)
+- TBD - [#TBD](../issues/TBD)
 
 #### Palin
-- [#TBD](../issues/TBD)
+- TBD - [#TBD](../issues/TBD)
 ```
