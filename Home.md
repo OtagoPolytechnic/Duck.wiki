@@ -2,12 +2,19 @@
 
 ## Sprint Planning, Reviews, and Retrospectives
 
-* To be added
-
 <details closed>
 <summary> Sprint 1 </summary>
 
-* To be added
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Planning)
+- [Retrospective](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Retrospective)
+- [Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Review)
+
+</details>
+
+<details closed>
+<summary> Sprint 2 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-2-planning)
 
 </details>
 
@@ -21,6 +28,13 @@
 
 </details>
 
+<details closed>
+<summary> Alpha v0.9.0 </summary>
+
+* [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.9.0)
+
+</details>
+
 ## Templates and Guidelines
 
 * [Code Review Template](Code-Review-Template)
@@ -29,4 +43,5 @@
 * [Development Workflow](Development-Workflow)
 
 ## Software Version
-Unity 2022.3.19f1
+- Up to Alpha v0.9.0: Unity 2021.3.19f1
+- After Alpha v0.9.0: Unity 2022.3.41f1
