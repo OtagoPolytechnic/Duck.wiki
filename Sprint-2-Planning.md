@@ -9,7 +9,7 @@ We will also keep the wiki up to date through the sprint as per normal. The vers
 | New weapon system | [#45](../issues/45)|
 | New ReadMe | [#40](../issues/40)|
 | High score system | [#TBD](../issues/TBD)| 
-| Boss system | [#TBD](../issues/TBD)|
+| Boss system | [#14](../issues/14)|
 | User testing form | [#44](../issues/44)|
 
 
@@ -27,7 +27,7 @@ We will also keep the wiki up to date through the sprint as per normal. The vers
 
 #### Kyle
 - User testing form - [#44](../issues/44)
-- Boss system - [#TBD](../issues/TBD)
+- Boss system - [#14](../issues/14)
 
 #### Alex
 - New weapon system - [#45](../issues/45)
