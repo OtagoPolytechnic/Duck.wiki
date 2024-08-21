@@ -31,10 +31,10 @@ We will also keep the wiki up to date through the sprint as per normal. The vers
 
 #### Alex
 - New weapon system - [#45](../issues/45)
+- Hit enemies after respawn - [#35](../issues/35)
 
 #### Palin
 - High score system - [#52](../issues/52)
 - New ReadMe - [#40](../issues/40)
 - Static variable resetting - [#43](../issues/43)
-- Hit enemies after respawn - [#35](../issues/35)
 - Can't enter high score names - [#34](../issues/34)
