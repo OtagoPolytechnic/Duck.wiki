@@ -8,7 +8,7 @@ As per usual we are going to keep up with the Wiki and ReadMe during this sprint
 ## Issues
 | Description                   | Issue link           |
 |-------------------------------|----------------------|
-| Testing terminal | [#TBD](../issues/TBD) |
+| Testing terminal | [#66](../issues/66) |
 | Enemy Spawning | [#13](../issues/13)|
 | Bosses | [#TBD](../issues/TBD)|
 | Pause Menu | [#7](../issues/7)|
@@ -27,7 +27,7 @@ As per usual we are going to keep up with the Wiki and ReadMe during this sprint
 ## Assignments
 
 #### Rohan
-- Testing Terminal - [#TBD](../issues/TBD)
+- Testing Terminal - [#66](../issues/66)
 - Pause Menu - [#7](../issues/7)
 
 #### Kyle
