@@ -35,7 +35,7 @@ As per usual we are going to keep up with the Wiki and ReadMe during this sprint
 
 #### Alex
 - Enemy Spawning - [#13](../issues/13)
-- Higher Level Enemies - [#63](../issues/63)|
+- Higher Level Enemies - [#63](../issues/63)
 
 #### Palin
 - Implement WIP Items - [#TBD](../issues/TBD)
