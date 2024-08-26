@@ -14,7 +14,7 @@ As per usual we are going to keep up with the Wiki and ReadMe during this sprint
 | Pause Menu | [#7](../issues/7)|
 | Higher Level Enemies | [#63](../issues/63)|
 | Implement WIP Items | [#64](../issues/64)|
-| Stat Scaling | [#TBD](../issues/TBD)|
+| Stat Scaling | [#65](../issues/65)|
 
 
 ## Bugs
@@ -39,6 +39,6 @@ As per usual we are going to keep up with the Wiki and ReadMe during this sprint
 
 #### Palin
 - Implement WIP Items - [#64](../issues/64)
-- Stat Scaling - [#TBD](../issues/TBD)
+- Stat Scaling - [#65](../issues/65)
 - Explosive Bullets don't work - [#25](../issues/25)
 - High score duplication [#62](../issues/62)
