@@ -14,6 +14,14 @@
 <summary> Sprint 2 </summary>
 
 - [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-2-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-2-Retrospective-and-Review)
+
+</details>
+
+<details closed>
+<summary> Sprint 3 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-3-Planning)
 
 </details>
 
@@ -34,6 +42,13 @@
 
 </details>
 
+<details closed>
+<summary> Alpha v0.10.1 </summary>
+
+* [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.10.1)
+
+</details>
+
 ## Templates and Guidelines
 
 * [Code Review Template](Code-Review-Template)
@@ -46,5 +61,5 @@
 - [Roadmap](Roadmap)
 
 ## Software Version
-- Up to Alpha v0.9.0: Unity 2021.3.19f1
-- After Alpha v0.9.0: Unity 2022.3.41f1
+- Pre Alpha v0.9.0: Unity 2021.3.19f1
+- Alpha v0.9.0: Unity 2022.3.41f1
