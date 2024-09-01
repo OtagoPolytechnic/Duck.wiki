@@ -47,6 +47,7 @@ All information is up to date as of v0.11.0 release
 | Overheat         | (NOT IMPLEMENTED)                                  | Machine Gun |
 | Piercing Bullets | Your bullets can pierce an additional enemy per item stack              | Machine Gun, Sniper Rifle, Dual Pistol, Pistol, Shotgun |
 | Bigger Barrel    | Add another 6 pellets to your shots                      | Shotgun |
+| Ricochet | Bullets can ricochet off an additional enemy | Machine Gun, Sniper Rifle, Dual Pistol, Pistol |
 
 ## Legendary
 
