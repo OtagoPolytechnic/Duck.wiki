@@ -1,5 +1,9 @@
 # Duck Game Wiki Index
 
+## Gameplay Information
+
+[Item tables](https://github.com/OtagoPolytechnic/Duck/wiki/Item-Tables)
+
 ## Sprint Planning, Reviews, and Retrospectives
 
 <details closed>
