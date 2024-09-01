@@ -43,10 +43,10 @@ All information is up to date as of v0.11.0 release
 
 | Name             | Description                                              | Weapons |
 |------------------|----------------------------------------------------------|-|
-| Explosive Bullets| Your bullets explode on impact. Deal 50% damage to nearby enemies and increase explosion size by 2 per item stack | Machine Gun, Sniper Rifle, Dual Pistol, Pistol, Shotgun |
+| Explosive Bullets| Your bullets explode on impact. Deal 50% damage to nearby enemies and increase explosion size by 2 per item stack | Machine Gun, Sniper Rifle, Dual Pistol, Pistol, Shotgun, Rocket Launcher |
 | Piercing Bullets | Your bullets can pierce an additional enemy per item stack              | Machine Gun, Sniper Rifle, Dual Pistol, Pistol, Shotgun |
 | Bigger Barrel    | Add another 6 pellets to your shots                      | Shotgun |
-| Ricochet | Bullets can ricochet off an additional enemy | Machine Gun, Sniper Rifle, Dual Pistol, Pistol |
+| Ricochet | Bullets ricochet off an additional enemy for each stack | Machine Gun, Sniper Rifle, Dual Pistol, Pistol |
 
 ## Legendary
 
