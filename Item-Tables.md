@@ -21,8 +21,6 @@ All information is up to date as of v0.11.0 release
 | Oats             | Increase max health by 10%                              |
 | Boots            | Increase speed by 5%                                    |
 | Illegal Trigger  | Shoot 10% faster                                        |
-| Chompers         | Hits bleed enemies for 2% max health per second. Picking up another increases bleed damage |
-| Weak Spots       | Gain 4% critical damage                                  |
 
 ## Uncommon
 
@@ -30,6 +28,7 @@ All information is up to date as of v0.11.0 release
 |------------------|----------------------------------------------------------|
 | Lucky Dive       | Gain two random stats from this list: 6 Damage, 6% Health, 3% Speed, 6% Fire rate, 5% Crit Chance, 3% Crit Damage |
 | Lucky Feather    | Gain 8% crit strike chance. Excess crit chance is converted to crit damage at a 2:1 ratio |
+| Weak Spots       | Gain 4% critical damage                                  |
 
 ## Rare
 
@@ -37,6 +36,7 @@ All information is up to date as of v0.11.0 release
 |------------------|----------------------------------------------------------|
 | Band-Aid         | Gain 1% max health regeneration per 3 seconds            |
 | Leech            | Gain lifesteal equal to 1% of your damage dealt          |
+| Chompers         | Hits bleed enemies for 2% max health per second. Picking up another increases bleed damage |
 
 
 ## Epic
