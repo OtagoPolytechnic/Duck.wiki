@@ -1,8 +1,17 @@
 # Items
 
+All information is up to date as of v0.11.0 release
+
 ## Weapons
-
-
+| Name             | Description                                              | Stat scaling |
+|------------------|----------------------------------------------------------|-|
+| Pistol | Starter weapon | No stat scaling applied |
+| Shotgun           | Shoots a spread of bullets. | 50% damage, 33% range, Cone spread, +6 bullets, 150% bullet speed, 150% shooting delay |
+| Sniper Rifle     | Long range high damage. | 300% damage, 200% crit chance, 5 flat crit damage, 200% crit damage scaling, 200% range, 200% shooting delay, 300% bullet speed, Zoom out effect (WIP)     |
+| Machine Gun      | High fire rate low damage                                | 33% damage, 20% shooting delay, 300% bullet speed |
+| Dual Pistols     | Get another pistol                                      | 50% shooting delay, New alternate bullet source |
+| Rocket Launcher  | Shoot explosive rockets (WIP)                           | 10 explosion size, 80% explosion damage, 200% shooting delay, 150% weapon range |
+| Sword            | Melee range with high damage (WIP)                       | Melee range, 150% damage, Pierces all enemies, Cone attack, 50% attack delay |
 
 ## Common
 
