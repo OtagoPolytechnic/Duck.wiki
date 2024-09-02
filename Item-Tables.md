@@ -7,11 +7,11 @@ All information is up to date as of v0.11.0 release
 |------------------|----------------------------------------------------------|-|
 | Pistol | Starter weapon | No stat scaling applied |
 | Shotgun           | Shoots a spread of bullets. | 50% damage, 33% range, Cone spread, +6 bullets, 150% bullet speed, 150% shooting delay |
-| Sniper Rifle     | Long range high damage. | 300% damage, 200% crit chance, 5 flat crit damage, 200% crit damage scaling, 200% range, 200% shooting delay, 300% bullet speed, Zoom out effect (WIP)     |
+| Sniper Rifle     | Long range high damage. | 300% damage, 200% crit chance, 5 flat crit damage, 200% crit damage scaling, 200% range, 200% shooting delay, 300% bullet speed, Zoom out effect     |
 | Machine Gun      | High fire rate low damage                                | 33% damage, 20% shooting delay, 300% bullet speed |
 | Dual Pistols     | Get another pistol                                      | 50% shooting delay, New alternate bullet source |
-| Rocket Launcher  | Shoot explosive rockets (WIP)                           | 5 explosion size, 100% explosion damage, 300% shooting delay, 150% weapon range |
-| Sword            | Melee range with high damage (WIP)                       | Melee range, 150% damage, Pierces all enemies, Cone attack, 50% attack delay |
+| Rocket Launcher  | Shoot explosive rockets (Not fully implemented)                           | 5 explosion size, 100% explosion damage, 300% shooting delay, 150% weapon range |
+| Sword            | Melee range with high damage (Not fully implemented)                       | Melee range, 150% damage, Pierces all enemies, Cone attack, 50% attack delay |
 
 ## Common
 
@@ -53,6 +53,13 @@ All information is up to date as of v0.11.0 release
 | Name             | Description                                              |
 |------------------|----------------------------------------------------------|
 | Egg | Gain an extra life |
+| Supercharger | Shoot 30% faster |
+| Eye of the Eagle | Gain 24% crit strike chance. Excess crit chance is converted to crit damage at a 2:1 ratio |
+| Rocket Boots | Increase speed by 15% |
+| Full Breakfast | Increase max health by 30% |
+| Expert Aim | Gain 12% critical damage |
+| Hollow-point bullets | Increase damage by 30 \n (before weapon scaling) |
+
 
 ## Cursed
 
