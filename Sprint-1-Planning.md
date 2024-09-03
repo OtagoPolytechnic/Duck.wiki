@@ -1,3 +1,7 @@
+## Members Present
+
+Alex, Palin, Rohan, Kyle
+
 ## Issues
 | Description                   | Issue link           |
 |-------------------------------|----------------------|
