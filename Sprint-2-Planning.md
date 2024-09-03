@@ -1,3 +1,7 @@
+## Team Members Present
+
+Alex, Palin, Rohan, Kyle
+
 ## Discussion
 
 We will also keep the wiki up to date through the sprint as per normal. The version of Unity was also updated from 2021 to 2022 at the start of this sprint to give us access to new tools.
