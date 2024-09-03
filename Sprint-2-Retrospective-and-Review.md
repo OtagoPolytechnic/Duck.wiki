@@ -1,3 +1,5 @@
+All members present for the review and retrospective meeting
+
 We cut the end of the sprint a little close with features still unmerged on the last day, but all intended branches were completed and are in the release. We want to try to avoid having any final issues to solve and merging on the final day in future. Despite this we are very happy with our progress and the number of features we added to the game. Our code reviews were helpful and led to good changes and issues being solved.
 
 All features were completed and merged into main this sprint. The base structure of the game has been made and the loop feels much more "game like". Most of our work in the future is going to be creating things to slot into that structure and fill out the WIP elements. We also noted that we need a major visual update at some point.
