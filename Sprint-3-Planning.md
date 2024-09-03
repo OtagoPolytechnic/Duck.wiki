@@ -14,11 +14,12 @@ As per usual we are going to keep up with the Wiki and ReadMe during this sprint
 |-------------------------------|----------------------|
 | Testing terminal | [#66](../issues/66) |
 | Enemy Spawning | [#13](../issues/13)|
-| Bosses | [#TBD](../issues/TBD)|
+| Boss stat scaling | [#69](../issues/69)|
 | Pause Menu | [#7](../issues/7)|
 | Higher Level Enemies | [#63](../issues/63)|
 | Implement WIP Items | [#64](../issues/64)|
 | Stat Scaling | [#65](../issues/65)|
+| Boss 1 combat | [#70](../issues/70)|
 
 
 ## Bugs
@@ -35,7 +36,8 @@ As per usual we are going to keep up with the Wiki and ReadMe during this sprint
 - Pause Menu - [#7](../issues/7)
 
 #### Kyle
-- Bosses - [#TBD](../issues/TBD)
+- Boss stat scaling - [#69](../issues/69)
+- Boss 1 combat - [#70](../issues/70)
 
 #### Alex
 - Enemy Spawning - [#13](../issues/13)
