@@ -1,4 +1,4 @@
-## Members Present
+## Team Members Present
 
 Alex, Palin, Rohan, Kyle
 
