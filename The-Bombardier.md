@@ -1,0 +1,1 @@
+This boss not only shoots bullets at the player but chucks out bombs in random directions. These bombs explode upon the player touching them as well as have randomly timed explosions.
