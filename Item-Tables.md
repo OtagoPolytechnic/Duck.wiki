@@ -28,7 +28,7 @@ All information is up to date as of v0.11.0 release
 |------------------|----------------------------------------------------------|
 | Lucky Dive       | Gain two random stats from this list: 6 Damage, 6% Health, 3% Speed, 6% Fire rate, 5% Crit Chance, 3% Crit Damage |
 | Lucky Feather    | Gain 8% crit strike chance. Excess crit chance is converted to crit damage at a 2:1 ratio |
-| Weak Spots       | Gain 4% critical damage                                  |
+| Weak Spots       | Gain 8% critical damage                                  |
 
 ## Rare
 
@@ -57,7 +57,7 @@ All information is up to date as of v0.11.0 release
 | Eye of the Eagle | Gain 24% crit strike chance. Excess crit chance is converted to crit damage at a 2:1 ratio |
 | Rocket Boots | Increase speed by 15% |
 | Full Breakfast | Increase max health by 30% |
-| Expert Aim | Gain 12% critical damage |
+| Expert Aim | Gain 24% critical damage |
 | Hollow-point bullets | Increase damage by 30 \n (before weapon scaling) |
 
 
