@@ -3,6 +3,7 @@
 ## Gameplay Information
 
 [Item tables](https://github.com/OtagoPolytechnic/Duck/wiki/Item-Tables)
+
 [Bosses](https://github.com/OtagoPolytechnic/Duck/wiki/Bosses)
 
 ## Sprint Planning, Reviews, and Retrospectives
