@@ -2,7 +2,7 @@
 
 ## Gameplay Information
 
-[Item tables](https://github.com/OtagoPolytechnic/Duck/wiki/Item-Tables)
+[Items](https://github.com/OtagoPolytechnic/Duck/wiki/Item-Tables)
 
 [Bosses](https://github.com/OtagoPolytechnic/Duck/wiki/Bosses)
 
@@ -28,6 +28,13 @@
 <summary> Sprint 3 </summary>
 
 - [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-3-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-3-Retrospective-and-Review)
+
+</details>
+
+<summary> Sprint 4 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-4-Planning)
 
 </details>
 
@@ -52,6 +59,12 @@
 <summary> Alpha v0.10.1 </summary>
 
 * [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.10.1)
+
+</details>
+
+<summary> Alpha v0.11.0 </summary>
+
+* [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.11.0)
 
 </details>
 
