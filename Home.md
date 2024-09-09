@@ -63,6 +63,7 @@
 
 </details>
 
+<details closed>
 <summary> Alpha v0.11.0 </summary>
 
 * [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.11.0)
