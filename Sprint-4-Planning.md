@@ -9,9 +9,14 @@ TBD
 ## Issues
 | Description                   | Issue link           |
 |-------------------------------|----------------------|
-| TBD                           | [#TBD](../issues/TBD)|
-| TBD                           | [#TBD](../issues/TBD) |
-| TBD                           | [#TBD](../issues/TBD) |
+| Vanish | [#87](../issues/87)|
+| Sword functionality | [#84](../issues/84) |
+| Decoy | [#83](../issues/83) |
+| Rocket Launcher upgrades | [#82](../issues/82) |
+| Shotgun Boss | [#81](../issues/81) |
+| Dash | [#10](../issues/10) |
+| Settings page | [#89](../issues/89) |
+| Credits page| [#90](../issues/90) |
 | Boss base | [#85](../issues/85)|
 
 ## Bugs
@@ -24,13 +29,18 @@ TBD
 ## Assignments
 
 #### Rohan
-- TBD - [#TBD](../issues/TBD)
+- Vanish - [#87](../issues/87)
+- Decoy - [#83](../issues/83)
+- Dash - [#10](../issues/10)
 
 #### Kyle
-- TBD - [#TBD](../issues/TBD)
+- Boss base - [#85](../issues/85)
+- Shotgun Boss - [#81](../issues/81)
 
 #### Alex
-- TBD - [#TBD](../issues/TBD)
+- Sword - [#84](../issues/84)
+- Rocket Launcher upgrades - [#82](../issues/82)
 
 #### Palin
-- TBD - [#TBD](../issues/TBD)
+- Settings - [#89](../issues/89)
+- Credits - [#90](../issues/90)
