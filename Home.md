@@ -32,6 +32,7 @@
 
 </details>
 
+<details closed>
 <summary> Sprint 4 </summary>
 
 - [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-4-Planning)
