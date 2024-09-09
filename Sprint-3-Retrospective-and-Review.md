@@ -1,0 +1,5 @@
+All members present for the review and retrospective meeting
+
+We were happy with our increment and progress this sprint. We agreed to have more discussion about design decisions as some of the features this sprint weren't clearly defined and had to be discussed and changed late in the sprint. We also still need to get our features up for review and reviewed earlier. Seeking out more user feedback is important to ensure that our features are being implemented correctly. 
+
+The only intended feature that wasn't implemented was a minor feature for the visuals for the Lucky Roll item. Everything else got in the increment and we were happy with all features. The wiki was updated with items and bosses but is still missing the roadmap. We are going to look into private sections of the GitHub wiki for the dev information. The ReadMe still needs features and credits. Build action needs to be improved.
