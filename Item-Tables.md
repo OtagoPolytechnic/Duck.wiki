@@ -1,6 +1,6 @@
 # Items
 
-All information is up to date as of v0.11.0 release
+All information is up to date as of v0.12.0 release
 
 ## Weapons
 | Name             | Description                                              | Stat scaling |
@@ -47,6 +47,9 @@ All information is up to date as of v0.11.0 release
 | Piercing Bullets | Your bullets pierce an additional enemy per item stack              | Machine Gun, Sniper Rifle, Dual Pistol, Pistol, Shotgun |
 | Bigger Barrel    | Add another 6 pellets to your shots                      | Shotgun |
 | Ricochet | Bullets ricochet off an additional enemy for each stack | Machine Gun, Sniper Rifle, Dual Pistol, Pistol |
+| Radiating Bombs | Explosions cause a radiating field, dealing 10% damage per stack each second | Rocket Launcher |
+| MOAB | Explosions double in size but also do half damage to you | Rocket Launcher |
+| Sword of the Master | While health is full, fire a projectile forward dealing 50% weapon damage | Sword |
 
 ## Legendary
 
