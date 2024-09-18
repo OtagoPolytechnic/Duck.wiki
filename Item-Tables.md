@@ -10,7 +10,7 @@ All information is up to date as of v0.12.0 release
 | Sniper Rifle     | Long range high damage. | 300% damage, 200% crit chance, 5 flat crit damage, 200% crit damage scaling, 200% range, 200% shooting delay, 300% bullet speed, Zoom out effect     |
 | Machine Gun      | High fire rate low damage                                | 33% damage, 20% shooting delay, 300% bullet speed |
 | Dual Pistols     | Get another pistol                                      | 50% shooting delay, New alternate bullet source |
-| Rocket Launcher  | Shoot explosive rockets (Not fully implemented)                           | 5 explosion size, 100% explosion damage, 300% shooting delay, 150% weapon range |
+| Rocket Launcher  | Shoot explosive rockets                           | 5 explosion size, 100% explosion damage, 300% shooting delay, 150% weapon range |
 | Sword            | Melee range with high damage (Not fully implemented)                       | Melee range, 150% damage, Pierces all enemies, Cone attack, 50% attack delay |
 
 ## Common
