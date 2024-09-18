@@ -6,6 +6,8 @@
 
 [Bosses](https://github.com/OtagoPolytechnic/Duck/wiki/Bosses)
 
+[Skills](https://github.com/OtagoPolytechnic/Duck/wiki/Skills)
+
 ## Sprint Planning, Reviews, and Retrospectives
 
 <details closed>
@@ -67,6 +69,13 @@
 <summary> Alpha v0.11.0 </summary>
 
 * [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.11.0)
+
+</details>
+
+<details closed>
+<summary> Alpha v0.12.0 </summary>
+
+* [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.12.0)
 
 </details>
 
