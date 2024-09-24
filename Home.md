@@ -38,7 +38,7 @@
 <summary> Sprint 4 </summary>
 
 - [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-4-Planning)
-- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-3-Retrospective-and-Review)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-4-Retrospective-and-Review)
 
 </details>
 
