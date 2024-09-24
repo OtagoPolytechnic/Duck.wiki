@@ -43,7 +43,7 @@
 </details>
 
 <details closed>
-<summary> Sprint 4 </summary>
+<summary> Sprint 5 </summary>
 
 - [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-5-Planning)
 
