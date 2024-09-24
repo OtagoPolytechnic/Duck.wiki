@@ -33,6 +33,6 @@ This sprint is on either side of the two-week break. We agreed to assign the sam
 - Sword upgrades - [#101](../issues/101)
 
 #### Palin
-- Rocket launcher lifesteal- [#99](../issues/99)
+- Rocket launcher lifesteal - [#99](../issues/99)
 - Splitting modes - [#103](../issues/103)
 - Item Panel Rework - [#104](../issues/104)
