@@ -1,0 +1,5 @@
+All members present for the review and retrospective meeting.
+
+The sprint was busy but good. Our timing of reviews was better than last sprint, but we still need to work on getting PRs ready for review and reviewed earlier. We all got a good amount of work done and helped each other out on our projects. We merged all branches a day early and then spent the Thursday class playtesting and fixing issues before our release. This let us find and fix a lot of bugs that otherwise would have made it into the released product. We want to keep doing this in future.
+
+We were really happy with the increment of the sprint. All branches we intended to add were successfully released. We have all but one of our weapons fully released with all upgrades and the final weapon (sword) is now functional and just needs 2 more epic upgrades.
