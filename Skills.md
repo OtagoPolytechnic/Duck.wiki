@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/75f5a171-db6f-43ee-aa9f-b49f35579bdb)
 
 
-All information is up to date as of v0.12.0 release
+All information is up to date as of v0.13.0 release
 
 ## Skills
 | Name             | Description                                              | Duration | Cooldown |
