@@ -50,6 +50,8 @@ All information is up to date as of v0.12.0 release
 | Radiating Bombs | Explosions cause a radiating field, dealing 10% damage per stack each second | Rocket Launcher |
 | MOAB | Explosions double in size but also do half damage to you | Rocket Launcher |
 | Sword of the Master | While health is full, fire a projectile forward dealing 50% weapon damage | Sword |
+| Reflector | Every 3 seconds, your next swing reflects enemy bullets. Each stack reduces cooldown by 0.5 seconds | Sword |
+| Claymore | Increase your weapon damage by 400%, but reduce attack speed to 33% | Sword |
 
 ## Legendary
 
