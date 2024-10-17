@@ -1,6 +1,6 @@
 # Items
 
-All information is up to date as of v0.12.0 release
+All information is up to date as of v0.13.0 release
 
 ## Weapons
 | Name             | Description                                              | Stat scaling |
@@ -11,7 +11,7 @@ All information is up to date as of v0.12.0 release
 | Machine Gun      | High fire rate low damage                                | 33% damage, 20% shooting delay, 300% bullet speed |
 | Dual Pistols     | Get another pistol                                      | 50% shooting delay, New alternate bullet source |
 | Rocket Launcher  | Shoot explosive rockets                           | 5 explosion size, 100% explosion damage, 300% shooting delay, 150% weapon range |
-| Sword            | Melee range with high damage (Not fully implemented)                       | Melee range, 150% damage, Pierces all enemies, Cone attack, 50% attack delay |
+| Sword            | Melee range with high damage | Melee range, 150% damage, Pierces all enemies, Cone attack, 50% attack delay |
 
 ## Common
 
@@ -63,15 +63,15 @@ All information is up to date as of v0.12.0 release
 | Rocket Boots | Increase speed by 15% |
 | Full Breakfast | Increase max health by 30% |
 | Expert Aim | Gain 24% critical damage |
-| Hollow-point bullets | Increase damage by 30 \n (before weapon scaling) |
+| Hollow-point bullets | Increase damage by 30 (before weapon scaling) |
 
 
 ## Cursed
 
 | Name             | Description                                              |
 |------------------|----------------------------------------------------------|
-| Midas Touch      | Enemies take 50% of their damage dealt when they damage you, but you are slowed by 50% |
-| Glass Cannon     | You gain double damage but lose half your health |
+| Spine Plate      | Enemies take 200% of their damage dealt when they damage you, but you are slowed by 25% |
+| Glass Cannon     | Increase your damage by 100%, but reduce your health by 50% |
 | Bloodletter's Curse | Gain 60% lifesteal and double the effectiveness of all future lifesteal items. Lose 1% of your max health every .1 seconds |
-| Stone Wall       | You gain double health but lose half your damage         |
+| Stone Wall       | Increase your health by 100%, but reduce your health by 50% |
 
