@@ -6,12 +6,12 @@ All information is up to date as of v0.13.0 release
 | Name             | Description                                              | Stat scaling |
 |------------------|----------------------------------------------------------|-|
 | Pistol | Starter weapon | No stat scaling applied |
-| Shotgun           | Shoots a spread of bullets. | 50% damage, 33% range, Cone spread, +6 bullets, 150% bullet speed, 150% shooting delay |
-| Sniper Rifle     | Long range high damage. | 300% damage, 200% crit chance, 5 flat crit damage, 200% crit damage scaling, 200% range, 200% shooting delay, 300% bullet speed, Zoom out effect     |
-| Machine Gun      | High fire rate low damage                                | 33% damage, 20% shooting delay, 300% bullet speed |
-| Dual Pistols     | Get another pistol                                      | 50% shooting delay, New alternate bullet source |
-| Rocket Launcher  | Shoot explosive rockets                           | 5 explosion size, 100% explosion damage, 300% shooting delay, 150% weapon range |
-| Sword            | Melee range with high damage | Melee range, 150% damage, Pierces all enemies, Cone attack, 50% attack delay |
+| Shotgun           | Shoots a spread of bullets. | 50% damage, 33% range, Cone spread, +6 bullets, 150% bullet speed, 75% attack speed |
+| Sniper Rifle     | Long range high damage. | 300% damage, 200% crit chance, 5 flat crit damage, 200% crit damage scaling, 200% range, 50% attack speed, 300% bullet speed, Zoom out effect     |
+| Machine Gun      | High fire rate low damage                                | 33% damage, 500% attack speed, 300% bullet speed |
+| Dual Pistols     | Get another pistol                                      | 200% attack speed, New alternate bullet source |
+| Rocket Launcher  | Shoot explosive rockets                           | 5 explosion size, 100% explosion damage, 33% attack speed, 150% weapon range |
+| Sword            | Melee range with high damage | Melee range, 150% damage, Pierces all enemies, Cone attack, 200% attack speed |
 
 ## Common
 
@@ -26,7 +26,7 @@ All information is up to date as of v0.13.0 release
 
 | Name             | Description                                              |
 |------------------|----------------------------------------------------------|
-| Lucky Dive       | Gain two random stats from this list: 6 Damage, 6% Health, 3% Speed, 6% Fire rate, 5% Crit Chance, 3% Crit Damage |
+| Lucky Dive       | Gain two random stats from this list: 6 Damage, 6% Health, 3% Speed, 6% Attack Speed, 5% Crit Chance, 3% Crit Damage |
 | Lucky Feather    | Gain 8% crit strike chance. Excess crit chance is converted to crit damage at a 2:1 ratio |
 | Weak Spots       | Gain 8% critical damage                                  |
 
@@ -35,7 +35,7 @@ All information is up to date as of v0.13.0 release
 | Name             | Description                                              |
 |------------------|----------------------------------------------------------|
 | Band-Aid         | Gain 1% max health regeneration per 3 seconds            |
-| Leech            | Gain lifesteal equal to 1% of your damage dealt          |
+| Leech            | Gain lifesteal equal to 1% of your damage dealt (Minimum 6 damage)          |
 | Chompers         | Hits bleed enemies for 1% max health per second. Picking up another increases bleed damage |
 
 
