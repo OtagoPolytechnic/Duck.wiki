@@ -36,7 +36,7 @@ All information is up to date as of v0.13.0 release
 |------------------|----------------------------------------------------------|
 | Band-Aid         | Gain 1% max health regeneration per 3 seconds            |
 | Leech            | Gain lifesteal equal to 1% of your damage dealt          |
-| Chompers         | Hits bleed enemies for 2% max health per second. Picking up another increases bleed damage |
+| Chompers         | Hits bleed enemies for 1% max health per second. Picking up another increases bleed damage |
 
 
 ## Epic
@@ -73,5 +73,5 @@ All information is up to date as of v0.13.0 release
 | Spine Plate      | Enemies take 200% of their damage dealt when they damage you, but you are slowed by 25% |
 | Glass Cannon     | Increase your damage by 100%, but reduce your health by 50% |
 | Bloodletter's Curse | Gain 60% lifesteal and double the effectiveness of all future lifesteal items. Lose 1% of your max health every .1 seconds |
-| Stone Wall       | Increase your health by 100%, but reduce your health by 50% |
+| Stone Wall       | Increase your health by 100%, but reduce your damage by 50% |
 
