@@ -1,4 +1,4 @@
-# Duck Game Wiki Index
+# Duck-struction Wiki Index
 
 ## Gameplay Information
 
@@ -46,6 +46,14 @@
 <summary> Sprint 5 </summary>
 
 - [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-5-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-5-Retrospective-and-Review)
+
+</details>
+
+<details closed>
+<summary> Sprint 6 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-6-Planning)
 
 </details>
 
@@ -84,6 +92,13 @@
 <summary> Alpha v0.12.0 </summary>
 
 * [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.12.0)
+
+</details>
+
+<details closed>
+<summary> Alpha v0.13.0 </summary>
+
+* [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.13.0)
 
 </details>
 
