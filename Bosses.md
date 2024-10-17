@@ -1,6 +1,6 @@
 # Boss Wiki Page
 
-All information is up to date as of v0.12.0 release
+All information is up to date as of v0.13.0 release
 
 ## Bosses
 
