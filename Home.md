@@ -10,56 +10,6 @@
 
 [Enemies](https://github.com/OtagoPolytechnic/Duck/wiki/Enemies)
 
-## Sprint Planning, Reviews, and Retrospectives
-
-<details closed>
-<summary> Sprint 1 </summary>
-
-- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Planning)
-- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Retrospective-and-Review)
-
-</details>
-
-<details closed>
-<summary> Sprint 2 </summary>
-
-- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-2-Planning)
-- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-2-Retrospective-and-Review)
-
-</details>
-
-<details closed>
-<summary> Sprint 3 </summary>
-
-- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-3-Planning)
-- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-3-Retrospective-and-Review)
-
-</details>
-
-<details closed>
-<summary> Sprint 4 </summary>
-
-- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-4-Planning)
-- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-4-Retrospective-and-Review)
-
-</details>
-
-<details closed>
-<summary> Sprint 5 </summary>
-
-- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-5-Planning)
-- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-5-Retrospective-and-Review)
-
-</details>
-
-<details closed>
-<summary> Sprint 6 </summary>
-
-- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-6-Planning)
-- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-6-Retrospective-and-Review)
-
-</details>
-
 ## Patches
 
 <details closed>
@@ -111,6 +61,57 @@
 * [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.1.0-beta)
 
 </details>
+
+## Sprint Planning, Reviews, and Retrospectives
+
+<details closed>
+<summary> Sprint 1 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-1-Retrospective-and-Review)
+
+</details>
+
+<details closed>
+<summary> Sprint 2 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-2-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-2-Retrospective-and-Review)
+
+</details>
+
+<details closed>
+<summary> Sprint 3 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-3-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-3-Retrospective-and-Review)
+
+</details>
+
+<details closed>
+<summary> Sprint 4 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-4-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-4-Retrospective-and-Review)
+
+</details>
+
+<details closed>
+<summary> Sprint 5 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-5-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-5-Retrospective-and-Review)
+
+</details>
+
+<details closed>
+<summary> Sprint 6 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-6-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-6-Retrospective-and-Review)
+
+</details>
+
 
 ## Templates and Guidelines
 
