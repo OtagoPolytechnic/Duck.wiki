@@ -56,6 +56,7 @@
 <summary> Sprint 6 </summary>
 
 - [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-6-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-6-Retrospective-and-Review)
 
 </details>
 
@@ -101,6 +102,13 @@
 <summary> Alpha v0.13.0 </summary>
 
 * [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.13.0)
+
+</details>
+
+<details closed>
+<summary> Beta v0.1.0 </summary>
+
+* [Release](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.1.0-beta)
 
 </details>
 
