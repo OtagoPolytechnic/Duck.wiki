@@ -1,5 +1,3 @@
-# Enemy Wiki Page
-
 All information is up to date as of Beta v0.1.0 release
 
 ## Dog
