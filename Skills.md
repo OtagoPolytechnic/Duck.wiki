@@ -9,5 +9,5 @@ All information is up to date as of v0.13.0 release
 | Name             | Description                                              | Duration | Cooldown |
 |------------------|----------------------------------------------------------|-|-|
 | Dash | Dash forward to dodge enemies. | 0.2 seconds | 3 seconds |
-| Vanish | Cloak yourself and take no damage. | 5 seconds | 15 seconds |
+| Vanish | Cloak yourself and take no damage. | 4 seconds | 15 seconds |
 | Decoy | Place a copy of yourself to distract enemies. | 10 seconds | 25 seconds |
