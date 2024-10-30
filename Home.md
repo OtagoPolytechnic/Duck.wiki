@@ -8,6 +8,8 @@
 
 [Skills](https://github.com/OtagoPolytechnic/Duck/wiki/Skills)
 
+[Enemies](https://github.com/OtagoPolytechnic/Duck/wiki/Enemies)
+
 ## Sprint Planning, Reviews, and Retrospectives
 
 <details closed>
