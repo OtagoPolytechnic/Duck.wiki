@@ -11,6 +11,7 @@ All information is up to date as of Beta v0.1.0 release
 | 15     |   | | | | |
 | 20     |   | | | | |
 | 25     |   | | | | |
+| 30+     |   | | | | |
 
 ## Bosses
 
