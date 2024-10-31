@@ -2,7 +2,7 @@
 
 ## Gameplay Information
 
-[Items](https://github.com/OtagoPolytechnic/Duck/wiki/Item-Tables)
+[Items](https://github.com/OtagoPolytechnic/Duck/wiki/Items)
 
 [Bosses](https://github.com/OtagoPolytechnic/Duck/wiki/Bosses)
 
