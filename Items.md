@@ -26,9 +26,9 @@ All information is up to date as of Beta v0.1.0 release
 |------------------|----------------------------------------------------------|
 | Lucky Dive       | Gain two random stats from this list: 6 Damage, 6% Health, 3% Speed, 6% Attack Speed, 5% Crit Chance, 3% Crit Damage |
 | Lucky Feather    | Gain 8% crit strike chance. Excess crit chance is converted to crit damage at a 2:1 ratio |
-| Weak Spots       | Gain 8% critical damage                                  |
-| Cooldown Reduction | Decrease your skill cooldown by 10% | 
-| Duration Increase | Increase your skill duration by 10% |
+| Weak Spots       | Gain 8% critical damage |
+| Second Wind | Decrease your skill cooldown by 10% | 
+| Increased Focus | Increase your skill duration by 10% |
 
 ## Rare
 
@@ -74,8 +74,8 @@ All information is up to date as of Beta v0.1.0 release
 | Glass Cannon     | Increase your damage by 100%, but reduce your health by 50% |
 | Bloodletter's Curse | Gain 60% lifesteal and double the effectiveness of all future lifesteal items. Lose 1% of your max health every .1 seconds |
 | Stone Wall       | Increase your health by 100%, but reduce your damage by 50% |
-| Cursed Vanish | Your shots during vanish deal 300% damage, but vanish cooldown is increased by 100% and duration is reduced by 50% |
-| Cursed Dash | Dash cooldown is reduced by 50%, but you no longer gain immunity during dash |
-| Cursed Decoy | Decoy explodes at the end of its duration for 100 times player damage, but decoy cooldown is increased by 25% | 
+| Corrupted Vanish | Your shots during vanish deal 300% damage, but vanish cooldown is increased by 100% and duration is reduced by 50% |
+| Corrupted Dash | Dash cooldown is reduced by 50%, but you no longer gain immunity during dash |
+| Corrupted Decoy | Decoy explodes at the end of its duration for 100 times player damage, but decoy cooldown is increased by 25% | 
 | Death's Dance | Your Crit and Crit Damage scale based on missing health health up to 80% |
 
