@@ -69,6 +69,7 @@
 ## Software Version
 - Pre Alpha v0.9.0: Unity 2021.3.19f1
 - Alpha v0.9.0: Unity 2022.3.41f1
+## Developer documentation
 
 <details closed>
 <summary> Developer documentation </summary>
