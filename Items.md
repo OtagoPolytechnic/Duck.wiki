@@ -43,12 +43,13 @@ All information is up to date as of Beta v0.1.0 release
 
 | Name             | Description                                              | Weapons |
 |------------------|----------------------------------------------------------|-|
-| Explosive Bullets| Your bullets explode on impact. Deal 50% damage to nearby enemies and increase explosion size by 2 per item stack | Machine Gun, Sniper Rifle, Dual Pistol, Pistol, Shotgun, Rocket Launcher |
+| Explosive Bullets| Your bullets explode on impact. Deal 50% damage to nearby enemies and increase explosion size by 2 per item stack | Machine Gun, Sniper Rifle, Dual Pistol, Pistol, Shotgun |
 | Piercing Bullets | Your bullets pierce an additional enemy per item stack              | Machine Gun, Sniper Rifle, Dual Pistol, Pistol, Shotgun |
 | Bigger Barrel    | Add another 4 pellets to your shots                      | Shotgun |
 | Ricochet | Bullets ricochet off an additional enemy for each stack | Machine Gun, Sniper Rifle, Dual Pistol, Pistol |
 | Radiating Bombs | Explosions cause a radiating field, dealing 10% damage per stack each second | Rocket Launcher |
-| MOAB | Explosions double in size and deal +50% damage | Rocket Launcher |
+| MOAB | Your explosions are half the size and deal +100% more damage | Rocket Launcher |
+| Direct Hit | Explosions double in size and deal +50% damage | Rocket Launcher |
 | Sword of the Master | While health is full, fire a projectile forward dealing 50% weapon damage | Sword |
 | Reflector | Every 3 seconds, your next swing reflects enemy bullets. Each stack reduces cooldown by 0.5 seconds | Sword |
 | Claymore | Increase your weapon damage by 400%, but reduce attack speed to 33% | Sword |
