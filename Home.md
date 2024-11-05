@@ -126,6 +126,14 @@
 
 </details>
 
+<details closed>
+<summary> Sprint 7 </summary>
+
+- [Planning](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-7-Planning)
+- [Retrospective and Review](https://github.com/OtagoPolytechnic/Duck/wiki/Sprint-7-Retrospective-and-Review)
+
+</details>
+
 
 ## Templates and Guidelines
 
