@@ -1,0 +1,5 @@
+All members present for the review and retrospective meeting.
+
+The sprint went well overall with all assigned work completed. The final boss was started this sprint and is being carried over to the next one, but this is a feature we weren't expecting to release until v0.2.0-beta. This was the official beta release as we now have reworked sprites and sounds. There are plenty of things that need to be improved or added before the full 1.0 release but very few obvious placeholders left. The development part of the sprint went long this week necessitating a long day on Thursday doing final fixes, but we still got everything out in time.
+
+We are thrilled with the increment of the sprint. The sprites, tiles, and sounds are fully reworked and fit with the rest of the game really well. We are one boss away from a complete run, the game is fully playable on controller, there are new items, and there was a large balance and bug fixing patch. The game has been much improved over the last two weeks, and we are proud to see how far we have come in this semester of work. We also have a new name: Duck-struction.
