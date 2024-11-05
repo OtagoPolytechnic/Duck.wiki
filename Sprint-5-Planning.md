@@ -13,7 +13,7 @@ This sprint is on either side of the two-week break. We agreed to assign the sam
 | Item Panel Rework | [#104](../issues/104)|
 | Splitting modes | [#103](../issues/103)|
 | Sword upgrades| [#101](../issues/101)|
-| Boss 3 | [#TBD](../issues/TBD)|
+| Riot Boss | [#107](../issues/107)|
 
 
 ## Bugs
@@ -27,7 +27,7 @@ This sprint is on either side of the two-week break. We agreed to assign the sam
 - Death Clarity - [#105](../issues/105)
 
 #### Kyle
-- Boss 3 - [#TBD](../issues/TBD)
+- Riot Boss - [#107](../issues/107)
 
 #### Alex
 - Sword upgrades - [#101](../issues/101)
