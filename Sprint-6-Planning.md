@@ -15,27 +15,29 @@ TBD
 | New Items | [#118](../issues/118) |
 | Sprite Rework | [#113](../issues/113) |
 | Standardizing Menu Design | [#127](../issues/127) |
-| TBD                           | [#TBD](../issues/TBD) |
-| TBD                           | [#TBD](../issues/TBD) |
-| TBD                           | [#TBD](../issues/TBD) |
-| TBD                           | [#TBD](../issues/TBD) |
+| Sounds | [#106](../issues/106) |
+| General Balance Changes | [(PR)#123](../issues/123) |
 
 
 ## Bugs
 | Description                   | Issue link           |
 |-------------------------------|----------------------|
-| TBD                           | [#TBD](../issues/TBD)|
+| General Bugfixing | [(PR)#124](../issues/124)|
 
 ## Assignments
 
 #### Rohan
-- TBD - [#TBD](../issues/TBD)
+- New Items [#118](../issues/118)
+- Sounds [#106](../issues/106)
 
 #### Kyle
-- TBD - [#TBD](../issues/TBD)
+- Blade Boss [#117](../issues/117)
 
 #### Alex
-- TBD - [#TBD](../issues/TBD)
+- Tile Changes [#114](../issues/114)
 
 #### Palin
-- TBD - [#TBD](../issues/TBD)
+- Balance Changes - [(PR)#123](../issues/123)
+- Bugfixes - [(PR)#124](../issues/124)
+- Controller Support [#128](../issues/128)
+- Standardizing Menu Design [#127](../issues/127)
