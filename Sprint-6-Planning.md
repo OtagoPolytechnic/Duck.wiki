@@ -1,10 +1,10 @@
 ## Team Members present
 
-TBD
+Alex, Rohan, Kyle, Palin
 
 ## Discussion
 
-TBD
+We have made a target of releasing into beta in this sprint and then having 2 weeks at the end of the semester to do a release with any final balance, bugfixes, and minor changes needed. This means that we need to finish the most obviously placeholder current features, sounds, tiles, and sprites. We also want controller support in our beta release. We have a large list of bugs and balance issues from doing user testing and some other features like the 4th of 5 bosses, some new items, and a standardizing pass over the menu design.
 
 ## Issues
 | Description                   | Issue link           |
