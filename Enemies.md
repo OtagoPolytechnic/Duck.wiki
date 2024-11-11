@@ -1,4 +1,4 @@
-All information is up to date as of Beta v0.1.0 release
+All information is up to date as of Beta v0.1.1 release
 
 ## Hunter
 
