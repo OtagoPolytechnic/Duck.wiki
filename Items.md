@@ -1,4 +1,4 @@
-All information is up to date as of Beta v0.1.1 release
+All information is up to date as of Beta v0.2.0 release
 
 ## Weapons
 | Name             | Description                                              | Stat scaling |
