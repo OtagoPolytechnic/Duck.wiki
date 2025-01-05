@@ -64,6 +64,12 @@
 
 </details>
 
+<summary> Beta v0.2 </summary>
+
+* [Beta Release v0.2.0](https://github.com/OtagoPolytechnic/Duck/releases/tag/v0.2.0-beta)
+
+</details>
+
 ## Development information
 
 - [Roadmap](Roadmap)
